@@ -244,9 +244,34 @@
          "draworder":"topdown",
          "id":70,
          "name":"Object Layer 2",
-         "objects":[],
-         "offsetx":0,
-         "offsety":3.34147368421051,
+         "objects":[
+                {
+                 "height":45.2582159624413,
+                 "id":31,
+                 "name":"Link to YT",
+                 "properties":[
+                        {
+                         "name":"openTab",
+                         "type":"string",
+                         "value":""
+                        }, 
+                        {
+                         "name":"openWebsite",
+                         "type":"string",
+                         "value":"https:\/\/youtube.com"
+                        }, 
+                        {
+                         "name":"openWebsiteClosable",
+                         "type":"bool",
+                         "value":true
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":76.8198665678281,
+                 "x":280.481838398814,
+                 "y":108.381517173215
+                }],
          "opacity":1,
          "type":"objectgroup",
          "visible":true,
@@ -254,7 +279,7 @@
          "y":0
         }],
  "nextlayerid":76,
- "nextobjectid":28,
+ "nextobjectid":32,
  "orientation":"orthogonal",
  "properties":[
         {
