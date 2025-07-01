@@ -428,7 +428,7 @@
                         {
                          "name":"openWebsite",
                          "type":"string",
-                         "value":"https:\/\/wikipedia.org"
+                         "value":"https:\/\/docs.google.com\/document\/d\/1NVJnvvUN5-lxvw0H2daHtMI9SyRYhIhx1yaxIxLM72E\/edit?tab=t.0"
                         }, 
                         {
                          "name":"openWebsiteTrigger",
@@ -444,8 +444,8 @@
                  "type":"area",
                  "visible":true,
                  "width":96,
-                 "x":241,
-                 "y":73.19385
+                 "x":127.666666666667,
+                 "y":49.19385
                 }],
          "opacity":1,
          "type":"objectgroup",
