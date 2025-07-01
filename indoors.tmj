@@ -547,23 +547,6 @@
                  "y":96
                 }, 
                 {
-                 "height":41.7684,
-                 "id":29,
-                 "name":"",
-                 "properties":[
-                        {
-                         "name":"clock",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":300.467633333333,
-                 "x":283.766183333333,
-                 "y":554.449133333333
-                }, 
-                {
                  "height":64,
                  "id":31,
                  "name":"link to website",
@@ -661,6 +644,23 @@
                  "width":0,
                  "x":304.52245019328,
                  "y":62.873476063039
+                }, 
+                {
+                 "height":41.7684,
+                 "id":36,
+                 "name":"",
+                 "properties":[
+                        {
+                         "name":"clock",
+                         "type":"bool",
+                         "value":true
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":300.468,
+                 "x":264.766,
+                 "y":545.1158
                 }],
          "opacity":1,
          "properties":[
@@ -771,7 +771,7 @@
          "y":0
         }],
  "nextlayerid":63,
- "nextobjectid":36,
+ "nextobjectid":37,
  "orientation":"orthogonal",
  "properties":[
         {
@@ -782,7 +782,7 @@
         {
          "name":"mapDescription",
          "type":"string",
-         "value":"A perfect virtual office to get started with WorkAdventure!"
+         "value":"Grundlagen von Medien erkl\u00e4ren"
         }, 
         {
          "name":"mapImage",
