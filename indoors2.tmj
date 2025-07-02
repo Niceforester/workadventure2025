@@ -480,6 +480,38 @@
                  "width":32,
                  "x":944,
                  "y":192
+                }, 
+                {
+                 "height":71.6123,
+                 "id":40,
+                 "name":"link to website",
+                 "properties":[
+                        {
+                         "name":"dynamic",
+                         "type":"bool",
+                         "value":true
+                        }, 
+                        {
+                         "name":"openWebsite",
+                         "type":"string",
+                         "value":"https:\/\/docs.google.com\/document\/d\/1ZhdXTRPvf5fI1XiADq2toVCgZ4g3xoOtTSXNXhUz8Lg\/edit?tab=t.a1flvgwvwqm"
+                        }, 
+                        {
+                         "name":"openWebsiteTrigger",
+                         "type":"string",
+                         "value":"onaction"
+                        }, 
+                        {
+                         "name":"openWebsiteTriggerMessage",
+                         "type":"string",
+                         "value":"Press SPACE or touch here to open a custom website"
+                        }],
+                 "rotation":0,
+                 "type":"area",
+                 "visible":true,
+                 "width":96,
+                 "x":244,
+                 "y":540.19385
                 }],
          "opacity":1,
          "type":"objectgroup",
@@ -601,7 +633,7 @@
          "y":0
         }],
  "nextlayerid":62,
- "nextobjectid":40,
+ "nextobjectid":41,
  "orientation":"orthogonal",
  "properties":[
         {
