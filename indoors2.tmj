@@ -428,7 +428,7 @@
                         {
                          "name":"openWebsite",
                          "type":"string",
-                         "value":"https:\/\/wikipedia.org"
+                         "value":"https:\/\/docs.google.com\/document\/d\/1ZhdXTRPvf5fI1XiADq2toVCgZ4g3xoOtTSXNXhUz8Lg\/edit?tab=t.a1flvgwvwqm"
                         }, 
                         {
                          "name":"openWebsiteTrigger",
@@ -444,8 +444,40 @@
                  "type":"area",
                  "visible":true,
                  "width":96,
-                 "x":241,
-                 "y":73.19385
+                 "x":251.140845070422,
+                 "y":548.545962676056
+                }, 
+                {
+                 "height":71.6123,
+                 "id":32,
+                 "name":"link to website",
+                 "properties":[
+                        {
+                         "name":"dynamic",
+                         "type":"bool",
+                         "value":true
+                        }, 
+                        {
+                         "name":"openWebsite",
+                         "type":"string",
+                         "value":""
+                        }, 
+                        {
+                         "name":"openWebsiteTrigger",
+                         "type":"string",
+                         "value":"onaction"
+                        }, 
+                        {
+                         "name":"openWebsiteTriggerMessage",
+                         "type":"string",
+                         "value":"Press SPACE or touch here to open a custom website"
+                        }],
+                 "rotation":0,
+                 "type":"area",
+                 "visible":true,
+                 "width":96,
+                 "x":239.746478873239,
+                 "y":60.5318781690141
                 }],
          "opacity":1,
          "type":"objectgroup",
@@ -567,7 +599,7 @@
          "y":0
         }],
  "nextlayerid":62,
- "nextobjectid":32,
+ "nextobjectid":33,
  "orientation":"orthogonal",
  "properties":[
         {

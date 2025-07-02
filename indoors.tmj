@@ -661,6 +661,39 @@
                  "width":0,
                  "x":304.52245019328,
                  "y":62.873476063039
+                }, 
+                {
+                 "height":0,
+                 "id":36,
+                 "name":"websiteURL",
+                 "point":true,
+                 "properties":[
+                        {
+                         "name":"default",
+                         "type":"string",
+                         "value":"https:\/\/qisserver.htwk-leipzig.de\/qisserver\/rds?state=notenspiegelStudent&next=list.vm&nextdir=qispos\/notenspiegel\/student&menuid=notenspiegelStudent&createInfos=Y&struct=auswahlBaum&nodeID=auswahlBaum%7Cabschluss%3Aabschl%3D84%2Cstgnr%3D1%7Cstudiengang%3Astg%3DINB%7Csemester%3Aabschl%3D84%2Cstg%3DINB%2Csemester%3D20251&expand=0&asi=abOE$6YKC0u7hiqQG2cP#auswahlBaum%7Cabschluss%3Aabschl%3D84%2Cstgnr%3D1%7Cstudiengang%3Astg%3DINB%7Csemester%3Aabschl%3D84%2Cstg%3DINB%2Csemester%3D20251"
+                        }, 
+                        {
+                         "name":"description",
+                         "type":"string",
+                         "value":"Test the website to embed with an iframe tester like https:\/\/iframetester.com\/"
+                        }, 
+                        {
+                         "name":"label",
+                         "type":"string",
+                         "value":"Website URL"
+                        }, 
+                        {
+                         "name":"persist",
+                         "type":"bool",
+                         "value":false
+                        }],
+                 "rotation":0,
+                 "type":"variable",
+                 "visible":true,
+                 "width":0,
+                 "x":640.52245019328,
+                 "y":624.206809396372
                 }],
          "opacity":1,
          "properties":[
@@ -771,7 +804,7 @@
          "y":0
         }],
  "nextlayerid":63,
- "nextobjectid":36,
+ "nextobjectid":37,
  "orientation":"orthogonal",
  "properties":[
         {
