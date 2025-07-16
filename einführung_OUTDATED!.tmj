@@ -271,6 +271,44 @@
                  "width":76.8198665678281,
                  "x":280.481838398814,
                  "y":108.381517173215
+                }, 
+                {
+                 "height":0,
+                 "id":32,
+                 "name":"bushDoor1",
+                 "point":true,
+                 "properties":[
+                        {
+                         "name":"closeLayer",
+                         "type":"string",
+                         "value":"removable_tiles\nremovable_collision"
+                        }, 
+                        {
+                         "name":"default",
+                         "type":"bool",
+                         "value":false
+                        }, 
+                        {
+                         "name":"door",
+                         "type":"bool",
+                         "value":true
+                        }, 
+                        {
+                         "name":"openLayer",
+                         "type":"string",
+                         "value":"open_layer_1"
+                        }, 
+                        {
+                         "name":"persist",
+                         "type":"bool",
+                         "value":true
+                        }],
+                 "rotation":0,
+                 "type":"variable",
+                 "visible":true,
+                 "width":0,
+                 "x":311.4261297944,
+                 "y":260.594178856884
                 }],
          "opacity":1,
          "type":"objectgroup",
@@ -279,7 +317,7 @@
          "y":0
         }],
  "nextlayerid":76,
- "nextobjectid":32,
+ "nextobjectid":33,
  "orientation":"orthogonal",
  "properties":[
         {
