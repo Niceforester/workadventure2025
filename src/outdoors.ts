@@ -19,7 +19,7 @@ WA.onInit().then(() => {
         playerInNpcZone = true;
 
         currentActionMessage = WA.ui.displayActionMessage({
-            message: "Press SPACE to talk to the NPC",
+            message: "Press SPACE to see credits!",
             callback: () => {
                 if (!playerInNpcZone) {
                     console.log("Ignored SPACE press: player already left zone");
@@ -27,7 +27,7 @@ WA.onInit().then(() => {
                 }
 
                 console.log("SPACE pressed - opening NPC popup");
-                currentPopup = WA.ui.openPopup("", "Welcome, traveler. Would you like to know a secret?", []);
+                currentPopup = WA.ui.openPopup("", "Credits: \n → Wissenschaftliche Arbeiten, ein Selbstlernkurs in Form eines Serious Game. Erstellt von Chaimae, Jojo aka. Johannes Schönwälder und Sally;           \n→ Pipoya (https://pipoya.itch.io/pipoya-free-rpg-character-sprites-32x32);           \n→ Mit großem Dank zur Verfügungstellung des Projektes: Wissenschaftliche Arbeiten, ein Selbstlernkurs in Form eines Serious Game. Erstellt von Erik Petersen, Kiara Schunk, Max Hollermann und Merlin Schuckert;           \n→ WorkAdventure (https://WorkAdventu.re),\nLicense: CC-BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)", []);
 
             }
         });
@@ -303,19 +303,18 @@ function setupQuizArea(quizAreaName: string, linkNumber: number) {
         try {
             // Hole den Link über die State-Variable oder direkt aus der Konfiguration
             const linkUrls: { [key: number]: string } = {
-                1: "https://learningapps.org/watch?v=pz4nc87nn25",
-                2: "https://learningapps.org/watch?v=pxqy0cv2a25", // Hier müssen Sie die echten URLs eintragen
-                3: "https://learningapps.org/watch?v=pn6ppp33525",
-                4: "https://learningapps.org/watch?v=pmyby8uza25",
-                5: "https://learningapps.org/watch?v=pf025qtmt25",
-                6: "https://learningapps.org/watch?v=ppd8n7me225",
-                7: "https://learningapps.org/watch?v=pr79y5gcj25",
-                8: "https://learningapps.org/watch?v=ps5qd6jqa25",
-                9: "https://learningapps.org/watch?v=pmv0bfusn25",
-                //TODO: die Links müssen noch geändert werden!!!
-                10: "https://learningapps.org/watch?v=pr79y5gcj25",
-                11: "https://learningapps.org/watch?v=ps5qd6jqa25",
-                12: "https://learningapps.org/watch?v=pmv0bfusn25"
+                1: "https://learningapps.org/watch?v=phx2whuyj25", //done
+                2: "https://learningapps.org/watch?v=p0dnv1f2325", //done
+                3: "https://learningapps.org/watch?v=pe2qe2ku325", //done
+                4: "https://learningapps.org/watch?v=pqcfvsh2t25", //done
+                5: "https://learningapps.org/watch?v=pzacuzu1t25", //done
+                6: "https://learningapps.org/watch?v=pf7do7ypc25", //done
+                7: "https://learningapps.org/watch?v=pha3a1ybj25", //done
+                8: "https://learningapps.org/watch?v=paixhpuhk25", //done
+                9: "https://learningapps.org/watch?v=pg39wfgmk25", //done
+                10: "https://learningapps.org/watch?v=pw3pfjuwt25", //done
+                11: "https://learningapps.org/watch?v=p0xo6bwxc25", //done
+                12: "https://learningapps.org/watch?v=p1tkf5r9525"  //done
             };
             
             const linkUrl = linkUrls[linkNumber];
