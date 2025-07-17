@@ -19,7 +19,7 @@ WA.onInit().then(() => {
         playerInNpcZone = true;
 
         currentActionMessage = WA.ui.displayActionMessage({
-            message: "Press SPACE to talk to the NPC",
+            message: "Herzlich Willkommen zum Kurs e-learning! Hier gibt es spannende Dinge zu entdecken! (Drück SPACE um mit Stolze sensei zu reden.)",
             callback: () => {
                 if (!playerInNpcZone) {
                     console.log("Ignored SPACE press: player already left zone");
@@ -27,7 +27,7 @@ WA.onInit().then(() => {
                 }
 
                 console.log("SPACE pressed - opening NPC popup");
-                currentPopup = WA.ui.openPopup("", "Welcome, traveler. Would you like to know a secret?", []);
+                currentPopup = WA.ui.openPopup("", "Heute geht es um KOMMUNIKATION! Schau Dich hier (und auch in folgenden Räumen) gerne um, um dein Wissen zu erweitern! In diesem Raum geht es um die Grundlagen von Medien.", []);
 
             }
         });
