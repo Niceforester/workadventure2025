@@ -27,7 +27,7 @@ WA.onInit().then(() => {
                 }
 
                 console.log("SPACE pressed - opening NPC popup");
-                currentPopup = WA.ui.openPopup("", "Credits: \n → Wissenschaftliche Arbeiten, ein Selbstlernkurs in Form eines Serious Game. Erstellt von Chaimae, Jojo aka. Johannes Schönwälder und Sally;           \n→ Pipoya (https://pipoya.itch.io/pipoya-free-rpg-character-sprites-32x32);           \n→ Mit großem Dank zur Verfügungstellung des Projektes: Wissenschaftliche Arbeiten, ein Selbstlernkurs in Form eines Serious Game. Erstellt von Erik Petersen, Kiara Schunk, Max Hollermann und Merlin Schuckert;           \n→ WorkAdventure (https://WorkAdventu.re),\nLicense: CC-BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)", []);
+                currentPopup = WA.ui.openPopup("", "Credits: \n → Interaktive Anwendungsaufgaben im e-Learning: Erstellt von Chaimaa Raif, Jojo aka. Johannes Schönwälder und Sally Almisbahi;           \n→ Pipoya (https://pipoya.itch.io/pipoya-free-rpg-character-sprites-32x32);           \n→ Unser Dozent Herr Stolze, der uns das zu verwendende Vorlesungsmaterial zur Verfügung gestellt hat;           \n→ Mit großem Dank zur Verfügungstellung des Partnerprojektes: Wissenschaftliche Arbeiten, ein Selbstlernkurs in Form eines Serious Game: Erstellt von Erik Petersen, Kiara Schunk, Max Hollermann und Merlin Schuckert;           \n→ WorkAdventure (https://WorkAdventu.re),\nLicense: CC-BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)", []);
 
             }
         });
@@ -114,7 +114,10 @@ const removableTilesCoordinates: { [key: string]: Array<{x: number, y: number}> 
     "treeQuiz12": [
         {x: 15, y: 44}, {x: 16, y: 44},
         {x: 13, y: 45}, {x: 14, y: 45},
-        {x: 9, y: 46}, {x: 10, y: 46}, //done
+        {x: 9, y: 46}, {x: 10, y: 46},
+        {x: 15, y: 47}, {x: 16, y: 47}, {x: 17, y: 47},
+        {x: 15, y: 48}, {x: 16, y: 48}, {x: 17, y: 48}, {x: 18, y: 48},
+        {x: 15, y: 49}, {x: 16, y: 49}, {x: 17, y: 49},
 
         {x: 53, y: 42}, {x: 54, y: 42},
         {x: 47, y: 43}, {x: 48, y: 43}, {x: 51, y: 43}, {x: 52, y: 43} //done
@@ -165,7 +168,6 @@ const removableCollisionCoordinates: { [key: string]: Array<{x: number, y: numbe
         {x: 15, y: 25}, {x: 16, y: 25},
         {x: 8, y: 26}, {x: 9, y: 26}, {x: 10, y: 26}, {x: 13, y: 26}, {x: 14, y: 26} //done
     ],
-    // TODO: 10 bis 12 noch überall anders implementieren
     "treeQuiz10": [
         {x: 13, y: 32}, {x: 14, y: 32},
         {x: 9, y: 33}, {x: 10, y: 33}, {x: 15, y: 33}, {x: 16, y: 33} //done
@@ -178,6 +180,9 @@ const removableCollisionCoordinates: { [key: string]: Array<{x: number, y: numbe
         {x: 15, y: 44}, {x: 16, y: 44},
         {x: 13, y: 45}, {x: 14, y: 45},
         {x: 8, y: 46}, {x: 9, y: 46}, {x: 10, y: 46},
+        {x: 15, y: 47}, {x: 16, y: 47}, {x: 17, y: 47},
+        {x: 15, y: 48}, {x: 17, y: 48}, {x: 18, y: 48},
+        {x: 15, y: 49}, {x: 16, y: 49}, {x: 17, y: 49},
 
         {x: 53, y: 42}, {x: 54, y: 42}, {x: 55, y: 42},
         {x: 47, y: 43}, {x: 48, y: 43}, {x: 51, y: 43}, {x: 52, y: 43} //done
@@ -341,52 +346,9 @@ function setupQuizArea(quizAreaName: string, linkNumber: number) {
         }
     });
 }
-/*
-// Funktion für die Dialoglogik eines einzelnen Objekts
-function setupObjectDialogue(character: CharacterName) {
-    let dialogueShown = false;
 
-    // Zurücksetzen des Zustands wenn Spieler den Layer verlässt
-    WA.room.onLeaveLayer(character).subscribe(() => {
-        dialogueShown = false;
-    });
-
-    WA.room.area.onEnter(character).subscribe(() => {
-        WA.chat.open();
-        
-        if (!dialogueShown) {
-            dialogData[character].forEach(message => {
-                WA.chat.sendChatMessage(message.text, {
-                    scope: 'local',
-                    author: message.author
-                });
-            });
-            
-            dialogueShown = true;
-        }
-    });
-
-    WA.room.area.onLeave(character).subscribe(() => {
-        WA.chat.close();
-    });
-}*/
 
 WA.onInit().then(() => {
-    /*
-    // Liste aller Objekte im Garten mit Dialogen
-    const gardenObjects: CharacterName[] = [
-        "beginning"
-    ];
-
-    // Dialoglogik für jedes Objekt einrichten
-    gardenObjects.forEach(object => {
-        if (dialogData[object]) {
-            setupObjectDialogue(object);
-        } else {
-            console.warn(`Dialog data missing for object: ${object}`);
-        }
-    });
-    */
     // Quiz-Areas einrichten
     for (let i = 1; i <= 12; i++) {
         setupQuizArea(`treeQuiz${i}`, i);

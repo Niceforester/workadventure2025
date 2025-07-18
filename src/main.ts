@@ -27,7 +27,7 @@ WA.onInit().then(() => {
                 }
 
                 console.log("SPACE pressed - opening NPC popup");
-                currentPopup = WA.ui.openPopup("", "Heute geht es um KOMMUNIKATION! Schau Dich hier (und auch in folgenden Räumen) gerne um, um dein Wissen zu erweitern! In diesem Raum geht es um die Grundlagen von Medien.", []);
+                currentPopup = WA.ui.openPopup("", "Heute geht es um KOMMUNIKATION! Schau Dich hier (und auch in folgenden Räumen) gerne um, um dein Wissen zu erweitern! Blicke immer zu erst auf die elektronischen Tafeln. Probier aus, welche Laptops funktionieren! In diesem Raum geht es um die Grundlagen von Medien.", []);
 
             }
         });
